@@ -82,28 +82,6 @@ An agentic AI platform that embeds intelligent support assistants into SaaS appl
 
 ---
 
-## 💼 Professional Experience
-
-**Junior Full Stack Developer — Vehant Consulting Services**
-
-`Dec 2025 – Present`
-
-- Developing a sports analytics platform for a US client with 2,000+ users.
-- Building football play analysis, grading, and ranking workflows.
-- Implementing asynchronous computation using Celery and Redis.
-- Developing AI-powered RAG assistants using LangGraph and pgvector.
-- Building multi-tenant ERP modules using FastAPI and PostgreSQL.
-
-**Frontend Developer Intern — Vehant Consulting Services**
-
-`Aug 2025 – Nov 2025`
-
-- Developed responsive web interfaces using React and Tailwind CSS.
-- Improved component rendering and frontend performance.
-- Modernized legacy frontend code and dependencies.
-
----
-
 ## 📊 GitHub Analytics
 
 <p align="center">
@@ -115,10 +93,18 @@ An agentic AI platform that embeds intelligent support assistants into SaaS appl
   <img width="80%" src="https://streak-stats.demolab.com?user=AjayDalal199&theme=tokyonight&hide_border=true" />
 </p>
 
-### 🐍 Contribution Activity
+
+## 🐍 My Contribution Graph
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/AjayDalal199/AjayDalal199/output/github-contribution-grid-snake-dark.svg" alt="GitHub contribution snake animation" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/AjayDalal199/AjayDalal199/output/github-contribution-grid-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)"
+      srcset="https://raw.githubusercontent.com/AjayDalal199/AjayDalal199/output/github-contribution-grid-snake.svg">
+    <img alt="GitHub Contribution Snake"
+      src="https://raw.githubusercontent.com/AjayDalal199/AjayDalal199/output/github-contribution-grid-snake.svg">
+  </picture>
 </p>
 
 ---
