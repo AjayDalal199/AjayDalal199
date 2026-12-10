@@ -64,28 +64,6 @@ An agentic AI platform that embeds intelligent support assistants into SaaS appl
 
 ---
 
-## 💼 Professional Experience
-
-**Junior Full Stack Developer — Vehant Consulting Services**
-
-`December 2025 – Present`
-
-- Developing a sports analytics platform for a US client serving 2,000+ users.
-- Building football play analysis workflows covering play data management, grading, and ranking.
-- Moving ranking and metrics computation to Celery and Redis background tasks.
-- Developing AI-powered RAG assistants using LangGraph and pgvector.
-- Building multi-tenant ERP modules using FastAPI and PostgreSQL.
-
-**Frontend Developer Intern — Vehant Consulting Services**
-
-`August 2025 – November 2025`
-
-- Developed responsive web application interfaces using React and Tailwind CSS.
-- Optimized React component rendering and improved application responsiveness.
-- Modernized legacy frontend code and upgraded dependencies.
-
----
-
 ## 📊 GitHub Analytics
 
 <p align="center">
