@@ -1,66 +1,144 @@
-# 👋 Hi, I'm Ajay Dalal
+# 👋 Hey, I'm Ajay Dalal
 
-🚀 **Full Stack Developer | Backend Engineer | AI/LLM Developer**
+### Full Stack Developer | Backend Engineer | Agentic AI Developer
 
-I'm a Full Stack Developer passionate about building scalable applications, robust backend systems, and AI-powered solutions.
+Building scalable applications, reliable backend systems, and intelligent AI-powered products.
 
-I have experience developing production-ready applications, including a sports analytics platform serving **2,000+ users** and multi-tenant ERP systems. I enjoy solving complex engineering challenges and turning ideas into reliable, real-world products.
+I enjoy working across the stack — from designing backend architectures and APIs to building responsive frontends and integrating AI agents into real-world applications.
 
-### 💻 What I Do
-
-- ⚙️ Build scalable backend systems using **Python, Django, FastAPI, and PostgreSQL**.
-- 🌐 Develop modern and responsive web applications using **React and TypeScript**.
-- 🤖 Build Agentic AI applications using **LangGraph, RAG, Tool Calling, and pgvector**.
-- 🔄 Implement asynchronous processing and background jobs using **Celery and Redis**.
-- 🧠 Explore AI agents, LLM integrations, and intelligent automation.
-
-### 🛠️ Tech Stack
-
-- **Languages:** Python, JavaScript, TypeScript
-- **Frontend:** React, TanStack Query, Zustand, Tailwind CSS
-- **Backend:** Django, Django REST Framework, FastAPI, Celery
-- **Database & Messaging:** PostgreSQL, Redis, pgvector
-- **AI & LLM:** LangGraph, RAG, Tool Calling, LangSmith
-- **Tools & Cloud:** Git, GitHub, Docker, AWS
-
-### 🚀 Featured Project
-
-- **[Actionable AI (A2I)](https://github.com/AjayDalal199)** – An agentic AI platform that embeds intelligent support assistants into SaaS applications, combining RAG-based knowledge retrieval with authenticated application actions and Human-in-the-Loop confirmations.
-
-### 📫 Connect With Me
-
-- 💼 LinkedIn: [linkedin.com/in/ajaydalal199](https://linkedin.com/in/ajaydalal199)
-- 📧 Email: [ajaydalal199@gmail.com](mailto:ajaydalal199@gmail.com)
-- 💻 GitHub: [github.com/AjayDalal199](https://github.com/AjayDalal199)
+- 🔭 Currently building **Full Stack & Agentic AI applications**
+- ⚙️ Experienced in **Django, FastAPI, React, and PostgreSQL**
+- 🤖 Exploring **Agentic AI, LangGraph, RAG, and LLM Tool Calling**
+- 🚀 Built production applications, including a sports analytics platform serving **2,000+ users**
+- 💡 Interested in scalable systems, intelligent automation, and solving real-world problems
 
 ---
 
-### 💻 Tech Stack & Tools
+## 🧑‍💻 About Me
 
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi)
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white)
-![Playwright](https://img.shields.io/badge/-playwright-%232EAD33?style=for-the-badge&logo=playwright&logoColor=white)
-![Vitest](https://img.shields.io/badge/-Vitest-252529?style=for-the-badge&logo=vitest&logoColor=FCC72B)
-![Testing-Library](https://img.shields.io/badge/-TestingLibrary-%23E33332.svg?style=for-the-badge&logo=testing-library&logoColor=white)
-![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+```python
+class AjayDalal:
+    def __init__(self):
+        self.name = "Ajay Dalal"
+        self.role = "Full Stack Developer"
+        self.languages = ["Python", "JavaScript", "TypeScript"]
+        self.backend = ["Django", "FastAPI", "DRF"]
+        self.frontend = ["React", "Tailwind CSS"]
+        self.databases = ["PostgreSQL", "Redis"]
+        self.ai = ["LangGraph", "RAG", "pgvector"]
+        self.current_focus = [
+            "Agentic AI",
+            "Scalable Backend Systems",
+            "Full Stack Development"
+        ]
 
-### 📊 GitHub Stats
+    def say_hi(self):
+        print("Thanks for visiting my profile!")
+```
 
-![](https://streak-stats.demolab.com/?user=AjayDalal199&theme=dark&hide_border=false)
+## ⚡ Tech Arsenal
 
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=AjayDalal199&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+**Languages**
+
+<p>
+<img src="https://skillicons.dev/icons?i=python,js,ts" />
+</p>
+
+**Frontend Development**
+
+<p>
+<img src="https://skillicons.dev/icons?i=react,tailwind,html,css" />
+</p>
+
+**Backend & Databases**
+
+<p>
+<img src="https://skillicons.dev/icons?i=django,fastapi,postgres,redis" />
+</p>
+
+**AI, DevOps & Tools**
+
+<p>
+<img src="https://skillicons.dev/icons?i=docker,aws,git,github,postman" />
+</p>
+
+**AI Technologies:** LangGraph · RAG · LangSmith · pgvector · Tool Calling
 
 ---
 
-💡 *Always curious, always building, and always learning something new.*
+## 🚀 Featured Project
+
+### 🤖 Actionable AI (A2I)
+
+An agentic AI platform that embeds intelligent support assistants into SaaS applications.
+
+- Built an end-to-end application using React, FastAPI, and PostgreSQL.
+- Implemented RAG-based document retrieval with pgvector.
+- Developed LangGraph agents with authenticated tool calling.
+- Added Human-in-the-Loop confirmation for sensitive actions.
+- Built streaming chat interfaces with source citations.
+
+**Core Technologies:** `LangGraph` `RAG` `FastAPI` `React` `PostgreSQL` `pgvector`
+
+---
+
+## 💼 Professional Experience
+
+**Junior Full Stack Developer — Vehant Consulting Services**
+
+`Dec 2025 – Present`
+
+- Developing a sports analytics platform for a US client with 2,000+ users.
+- Building football play analysis, grading, and ranking workflows.
+- Implementing asynchronous computation using Celery and Redis.
+- Developing AI-powered RAG assistants using LangGraph and pgvector.
+- Building multi-tenant ERP modules using FastAPI and PostgreSQL.
+
+**Frontend Developer Intern — Vehant Consulting Services**
+
+`Aug 2025 – Nov 2025`
+
+- Developed responsive web interfaces using React and Tailwind CSS.
+- Improved component rendering and frontend performance.
+- Modernized legacy frontend code and dependencies.
+
+---
+
+## 📊 GitHub Analytics
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=AjayDalal199&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AjayDalal199&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
+
+<p align="center">
+  <img width="80%" src="https://streak-stats.demolab.com?user=AjayDalal199&theme=tokyonight&hide_border=true" />
+</p>
+
+### 🐍 Contribution Activity
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/AjayDalal199/AjayDalal199/output/github-contribution-grid-snake-dark.svg" alt="GitHub contribution snake animation" />
+</p>
+
+---
+
+## 🤝 Let's Connect
+
+<p align="left">
+<a href="https://linkedin.com/in/ajaydalal199">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+<a href="mailto:ajaydalal199@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+<a href="https://github.com/AjayDalal199">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+</p>
+
+---
+
+<p align="center">
+  <i>"Building things that solve problems, one commit at a time."</i>
+</p>
