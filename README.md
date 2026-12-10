@@ -84,21 +84,21 @@ An agentic AI platform that embeds intelligent support assistants into SaaS appl
 
 ## 📊 GitHub Analytics
 
-<p align="center">
+<div align="center">
   <img height="180"
     src="https://github-stats-extended.vercel.app/api?username=AjayDalal199&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"
-    alt="Ajay's GitHub Stats" />
+    alt="GitHub Stats" />
 
   <img height="180"
     src="https://github-stats-extended.vercel.app/api/top-langs/?username=AjayDalal199&layout=compact&theme=tokyonight&hide_border=true"
-    alt="Most Used Languages" />
-</p>
+    alt="Top Languages" />
+</div>
 
-
-<p align="center">
-  <img width="80%" src="https://streak-stats.demolab.com?user=AjayDalal199&theme=tokyonight&hide_border=true" />
-</p>
-
+<div align="center">
+  <img width="80%"
+    src="https://streak-stats.demolab.com?user=AjayDalal199&theme=tokyonight&hide_border=true"
+    alt="GitHub Streak" />
+</div>
 
 ## 🐍 My Contribution Graph
 
