@@ -14,24 +14,6 @@ I enjoy working across the stack — from designing backend architectures and AP
 
 ---
 
-## 🧑‍💻 About Me
-
-I'm a Full Stack Developer who enjoys building products from the ground up — designing backend architectures, developing intuitive user interfaces, and integrating AI-powered capabilities.
-
-Currently working on production applications involving sports analytics, ERP systems, and Agentic AI.
-
-**A few things about my work:**
-
-- ⚡ Building scalable REST APIs and backend services with Django and FastAPI.
-- 🏗️ Developing full-stack applications using React, TypeScript, and PostgreSQL.
-- 🤖 Creating AI agents with LangGraph, RAG, pgvector, and tool calling.
-- 🔄 Working with asynchronous tasks, Redis, and Celery for reliable background processing.
-- 🎯 Focused on writing maintainable code and building solutions that solve real-world problems.
-
-I enjoy exploring new technologies, understanding how systems work under the hood, and continuously improving as an engineer.
-
----
-
 ## ⚡ Tech Stack & Tools
 
 **Languages**
@@ -71,6 +53,7 @@ I enjoy exploring new technologies, understanding how systems work under the hoo
 An agentic AI platform that embeds intelligent support assistants into SaaS applications, combining knowledge retrieval with actions executed through application APIs.
 
 **Key Features:**
+
 - Built an end-to-end application using React, FastAPI, and PostgreSQL.
 - Implemented a RAG pipeline with document ingestion, chunking, and pgvector search.
 - Developed LangGraph agents with authenticated tool calling.
@@ -106,18 +89,12 @@ An agentic AI platform that embeds intelligent support assistants into SaaS appl
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <img height="180"
-    src="https://github-stats-extended.vercel.app/api?username=AjayDalal199&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"
-    alt="GitHub Stats" />
-  <img height="180"
-    src="https://github-stats-extended.vercel.app/api/top-langs/?username=AjayDalal199&layout=compact&theme=tokyonight&hide_border=true"
-    alt="Top Languages" />
+  <img height="180" src="https://github-stats-extended.vercel.app/api?username=AjayDalal199&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Stats" />
+  <img height="180" src="https://github-stats-extended.vercel.app/api/top-langs/?username=AjayDalal199&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 </p>
 
 <p align="center">
-  <img width="80%"
-    src="https://streak-stats.demolab.com?user=AjayDalal199&theme=tokyonight&hide_border=true"
-    alt="GitHub Contribution Streak" />
+  <img width="80%" src="https://streak-stats.demolab.com?user=AjayDalal199&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak" />
 </p>
 
 ---
@@ -126,12 +103,9 @@ An agentic AI platform that embeds intelligent support assistants into SaaS appl
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)"
-      srcset="https://raw.githubusercontent.com/AjayDalal199/AjayDalal199/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)"
-      srcset="https://raw.githubusercontent.com/AjayDalal199/AjayDalal199/output/github-contribution-grid-snake.svg">
-    <img alt="GitHub Contribution Snake"
-      src="https://raw.githubusercontent.com/AjayDalal199/AjayDalal199/output/github-contribution-grid-snake.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AjayDalal199/AjayDalal199/output/github-contribution-grid-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AjayDalal199/AjayDalal199/output/github-contribution-grid-snake.svg">
+    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/AjayDalal199/AjayDalal199/output/github-contribution-grid-snake.svg">
   </picture>
 </p>
 
@@ -139,13 +113,15 @@ An agentic AI platform that embeds intelligent support assistants into SaaS appl
 
 ## 🤝 Let's Connect
 
-<p align="left">
+<p align="center">
   <a href="https://linkedin.com/in/ajaydalal199">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
+  &nbsp;&nbsp;
   <a href="mailto:ajaydalal199@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
+  &nbsp;&nbsp;
   <a href="https://github.com/AjayDalal199">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
